@@ -4,13 +4,47 @@
     <title>DbCat (Windows)</title>
     <!-- ITEMS -->
     <item>
+      <title>DbCat 0.11.0 (Windows x64)</title>
+      <pubDate>Thu, 03 Dec 2026 08:50:16 +0000</pubDate>
+      <sparkle:version>0.11.0</sparkle:version>
+      <sparkle:shortVersionString>0.11.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/dbcat-app/dbcat/releases/tag/v0.11.0</link>
+      <description><![CDATA[<style>
+body { margin: 0; padding: 10px 14px; font: 13px/1.4 -apple-system, "Segoe UI", sans-serif; color: #1d1d1f; }
+ul { margin: 0; padding: 0; list-style: none; }
+li { margin: 0 0 4px; color: #55555a; }
+li strong { color: #1d1d1f; font-weight: 600; }
+p { margin: 8px 0 0; }
+p.ask { margin-top: 10px; padding-top: 8px; border-top: 1px solid #e3e3e6; font-size: 11px; color: #6e6e73; }
+a { color: #0066cc; text-decoration: none; }
+a:hover { text-decoration: underline; }
+@media (prefers-color-scheme: dark) {
+  body, li strong { color: #f5f5f7; }
+  li { color: #b4b4b9; }
+  p.ask { color: #98989d; border-top-color: #48484a; }
+  a { color: #4da3ff; }
+}
+</style>
+<ul>
+  <li><strong>DuckDB 2.0</strong>: Runs in its own process to contain crashes.</li>
+  <li><strong>DuckDB backup</strong>: Back up, restore and export to Parquet.</li>
+  <li><strong>Write protection menu</strong>: Change it from the title bar.</li>
+  <li><strong>More undo</strong>: ER drags, grants and Redis edits, by step.</li>
+  <li><strong>Faster opening</strong>: Fewer connections and round trips.</li>
+</ul>
+<p><a href="https://dbcat.forzens.com/changelog/#v0.11.0">Full release notes</a></p>
+<p class="ask">Switched back to another tool recently? <a href="https://dbcat.forzens.com/feedback#from=update">Tell us why</a>. We read every reply.</p>]]></description>
+      <enclosure url="https://dbcat-dl.forzens.com/DbCat-0.11.0-x64-setup.exe" sparkle:os="windows-x64" sparkle:installerArguments="/SILENT /SP- /RELAUNCH=1" type="application/octet-stream" sparkle:edSignature="1lT715Tn58UyPr+4L0avIoU5JmFMquLijFgrtXWfV8qyC+aOsXHYq+bw9uR+TgO37fUQ7qUZ58OikivTQxbGDQ==" length="39731325"/>
+    </item>
+    <item>
       <title>DbCat 0.10.0 (Windows x64)</title>
       <pubDate>Sat, 28 Nov 2026 10:48:14 +0000</pubDate>
       <sparkle:version>0.10.0</sparkle:version>
       <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>10.0</sparkle:minimumSystemVersion>
       <link>https://github.com/dbcat-app/dbcat/releases/tag/v0.10.0</link>
-      <enclosure url="https://dbcat-dl.forzens.com/DbCat-0.10.0-x64-setup.exe" sparkle:os="windows-x64" sparkle:installerArguments="/SILENT /SP- /RELAUNCH=1" type="application/octet-stream" sparkle:edSignature="r22viDTPmQK5KUQqElCqTRyJheXIj7tc3sYDu845J5JQtzCTTkwOJsJKDg6a6wcUoKchDqw8qNfMZlGOSmpUCQ==" length="35341602"/>
+      <enclosure url="https://github.com/dbcat-app/dbcat/releases/download/v0.10.0/DbCat-0.10.0-x64-setup.exe" sparkle:os="windows-x64" sparkle:installerArguments="/SILENT /SP- /RELAUNCH=1" type="application/octet-stream" sparkle:edSignature="r22viDTPmQK5KUQqElCqTRyJheXIj7tc3sYDu845J5JQtzCTTkwOJsJKDg6a6wcUoKchDqw8qNfMZlGOSmpUCQ==" length="35341602"/>
     </item>
     <item>
       <title>DbCat 0.9.0 (Windows x64)</title>
