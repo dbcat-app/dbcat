@@ -4,6 +4,73 @@
     <title>DbCat</title>
     <!-- ITEMS -->
     <item>
+      <title>DbCat 0.14.0 (Apple Silicon)</title>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <pubDate>Thu, 17 Dec 2026 07:27:44 +0000</pubDate>
+      <sparkle:version>3087</sparkle:version>
+      <sparkle:shortVersionString>0.14.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/dbcat-app/dbcat/releases/tag/v0.14.0</link>
+      <description><![CDATA[<style>
+body { margin: 0; padding: 10px 14px; font: 13px/1.4 -apple-system, "Segoe UI", sans-serif; color: #1d1d1f; }
+ul { margin: 0; padding: 0; list-style: none; }
+li { margin: 0 0 4px; color: #55555a; }
+li strong { color: #1d1d1f; font-weight: 600; }
+p { margin: 8px 0 0; }
+p.ask { margin-top: 10px; padding-top: 8px; border-top: 1px solid #e3e3e6; font-size: 11px; color: #6e6e73; }
+a { color: #0066cc; text-decoration: none; }
+a:hover { text-decoration: underline; }
+@media (prefers-color-scheme: dark) {
+  body, li strong { color: #f5f5f7; }
+  li { color: #b4b4b9; }
+  p.ask { color: #98989d; border-top-color: #48484a; }
+  a { color: #4da3ff; }
+}
+</style>
+<ul>
+  <li><strong>Title Bar Activity</strong>: Tasks, slow queries and AI calls.</li>
+  <li><strong>Backup Dependency Gaps</strong>: Missing tables and views show first.</li>
+  <li><strong>Split Backup and Restore</strong>: One layout for SQL, Mongo, Redis.</li>
+  <li><strong>Restore to Another Database</strong>: Pick or create the target.</li>
+</ul>
+<p><a href="https://dbcat.forzens.com/changelog/#v0.14.0">Full release notes</a></p>
+<p class="ask">Switched back to another tool recently? <a href="https://dbcat.forzens.com/feedback#from=update">Tell us why</a>. We read every reply.</p>]]></description>
+      <enclosure url="https://github.com/dbcat-app/dbcat/releases/download/v0.14.0/DbCat-0.14.0-arm64.dmg" type="application/octet-stream" sparkle:edSignature="gy2YsaiXEl8Sx5J9w54tsbeqd4nUkBUTlKCkiIUDw/w7vFfF0b7UL63dgDAlaUvcB9mYiJBkN5qhNu8os926AQ==" length="38702168"/>
+    </item>
+    <item>
+      <title>DbCat 0.14.0 (Intel)</title>
+      <pubDate>Thu, 17 Dec 2026 07:29:47 +0000</pubDate>
+      <sparkle:version>3087</sparkle:version>
+      <sparkle:shortVersionString>0.14.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/dbcat-app/dbcat/releases/tag/v0.14.0</link>
+      <description><![CDATA[<style>
+body { margin: 0; padding: 10px 14px; font: 13px/1.4 -apple-system, "Segoe UI", sans-serif; color: #1d1d1f; }
+ul { margin: 0; padding: 0; list-style: none; }
+li { margin: 0 0 4px; color: #55555a; }
+li strong { color: #1d1d1f; font-weight: 600; }
+p { margin: 8px 0 0; }
+p.ask { margin-top: 10px; padding-top: 8px; border-top: 1px solid #e3e3e6; font-size: 11px; color: #6e6e73; }
+a { color: #0066cc; text-decoration: none; }
+a:hover { text-decoration: underline; }
+@media (prefers-color-scheme: dark) {
+  body, li strong { color: #f5f5f7; }
+  li { color: #b4b4b9; }
+  p.ask { color: #98989d; border-top-color: #48484a; }
+  a { color: #4da3ff; }
+}
+</style>
+<ul>
+  <li><strong>Title Bar Activity</strong>: Tasks, slow queries and AI calls.</li>
+  <li><strong>Backup Dependency Gaps</strong>: Missing tables and views show first.</li>
+  <li><strong>Split Backup and Restore</strong>: One layout for SQL, Mongo, Redis.</li>
+  <li><strong>Restore to Another Database</strong>: Pick or create the target.</li>
+</ul>
+<p><a href="https://dbcat.forzens.com/changelog/#v0.14.0">Full release notes</a></p>
+<p class="ask">Switched back to another tool recently? <a href="https://dbcat.forzens.com/feedback#from=update">Tell us why</a>. We read every reply.</p>]]></description>
+      <enclosure url="https://dbcat-dl.forzens.com/DbCat-0.14.0-x86_64.dmg" type="application/octet-stream" sparkle:edSignature="bsCvk9u/duZhhZ5LLI2tszKTfEubhdkWO5ZEL52FiuX+zkI9lQ+zCmHGzfqNmH1IXkTAA/oBg9SMxM+erNsSAw==" length="45876313"/>
+    </item>
+    <item>
       <title>DbCat 0.13.0 (Apple Silicon)</title>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
       <pubDate>Mon, 14 Dec 2026 05:22:20 +0000</pubDate>
@@ -34,7 +101,7 @@ a:hover { text-decoration: underline; }
 </ul>
 <p><a href="https://dbcat.forzens.com/changelog/#v0.13.0">Full release notes</a></p>
 <p class="ask">Switched back to another tool recently? <a href="https://dbcat.forzens.com/feedback#from=update">Tell us why</a>. We read every reply.</p>]]></description>
-      <enclosure url="https://dbcat-dl.forzens.com/DbCat-0.13.0-arm64.dmg" type="application/octet-stream" sparkle:edSignature="lBsyXPzWWGZr7L8oLxLGtGhuwo1YxGgE2VtEQAEocn1k7nBdtlA1Cp5MA6210g77aaeTeBeLMsNzE6qqCP0sDw==" length="38222425"/>
+      <enclosure url="https://github.com/dbcat-app/dbcat/releases/download/v0.13.0/DbCat-0.13.0-arm64.dmg" type="application/octet-stream" sparkle:edSignature="lBsyXPzWWGZr7L8oLxLGtGhuwo1YxGgE2VtEQAEocn1k7nBdtlA1Cp5MA6210g77aaeTeBeLMsNzE6qqCP0sDw==" length="38222425"/>
     </item>
     <item>
       <title>DbCat 0.13.0 (Intel)</title>
@@ -66,7 +133,7 @@ a:hover { text-decoration: underline; }
 </ul>
 <p><a href="https://dbcat.forzens.com/changelog/#v0.13.0">Full release notes</a></p>
 <p class="ask">Switched back to another tool recently? <a href="https://dbcat.forzens.com/feedback#from=update">Tell us why</a>. We read every reply.</p>]]></description>
-      <enclosure url="https://dbcat-dl.forzens.com/DbCat-0.13.0-x86_64.dmg" type="application/octet-stream" sparkle:edSignature="+A31My9J21OjIEpOJQ1Fx45T1Z6ZeOkx4eBwH1SeMOcTeYUkNCTXGxCJe9iZneqoPbb1oBaI7NSQM8bZ9AZkCQ==" length="45401178"/>
+      <enclosure url="https://github.com/dbcat-app/dbcat/releases/download/v0.13.0/DbCat-0.13.0-x86_64.dmg" type="application/octet-stream" sparkle:edSignature="+A31My9J21OjIEpOJQ1Fx45T1Z6ZeOkx4eBwH1SeMOcTeYUkNCTXGxCJe9iZneqoPbb1oBaI7NSQM8bZ9AZkCQ==" length="45401178"/>
     </item>
     <item>
       <title>DbCat 0.12.1 (Apple Silicon)</title>
