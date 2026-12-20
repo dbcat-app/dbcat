@@ -4,6 +4,36 @@
     <title>DbCat</title>
     <!-- ITEMS -->
     <item>
+      <title>DbCat 0.14.1 (Intel)</title>
+      <pubDate>Sun, 20 Dec 2026 06:04:44 +0000</pubDate>
+      <sparkle:version>3091</sparkle:version>
+      <sparkle:shortVersionString>0.14.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/dbcat-app/dbcat/releases/tag/v0.14.1</link>
+      <description><![CDATA[<style>
+body { margin: 0; padding: 10px 14px; font: 13px/1.4 -apple-system, "Segoe UI", sans-serif; color: #1d1d1f; }
+ul { margin: 0; padding: 0; list-style: none; }
+li { margin: 0 0 4px; color: #55555a; }
+li strong { color: #1d1d1f; font-weight: 600; }
+p { margin: 8px 0 0; }
+p.ask { margin-top: 10px; padding-top: 8px; border-top: 1px solid #e3e3e6; font-size: 11px; color: #6e6e73; }
+a { color: #0066cc; text-decoration: none; }
+a:hover { text-decoration: underline; }
+@media (prefers-color-scheme: dark) {
+  body, li strong { color: #f5f5f7; }
+  li { color: #b4b4b9; }
+  p.ask { color: #98989d; border-top-color: #48484a; }
+  a { color: #4da3ff; }
+}
+</style>
+<ul>
+  <li><strong>Touch Bar Crash Fixed</strong>: No more crash on closing a window.</li>
+</ul>
+<p><a href="https://dbcat.forzens.com/changelog/#v0.14.1">Full release notes</a></p>
+<p class="ask">Switched back to another tool recently? <a href="https://dbcat.forzens.com/feedback#from=update">Tell us why</a>. We read every reply.</p>]]></description>
+      <enclosure url="https://dbcat-dl.forzens.com/DbCat-0.14.1-x86_64.dmg" type="application/octet-stream" sparkle:edSignature="F/BE/etj9NVVWR0nDO/WYKJ5Diyw6E8ZyrLko7dl7nw/6Lj8+nb1lC5oTlJ6egEPdgDOb/xRNWiSfalEjH/GCg==" length="45876826"/>
+    </item>
+    <item>
       <title>DbCat 0.14.0 (Intel)</title>
       <pubDate>Thu, 17 Dec 2026 07:29:47 +0000</pubDate>
       <sparkle:version>3087</sparkle:version>
@@ -34,7 +64,7 @@ a:hover { text-decoration: underline; }
 </ul>
 <p><a href="https://dbcat.forzens.com/changelog/#v0.14.0">Full release notes</a></p>
 <p class="ask">Switched back to another tool recently? <a href="https://dbcat.forzens.com/feedback#from=update">Tell us why</a>. We read every reply.</p>]]></description>
-      <enclosure url="https://dbcat-dl.forzens.com/DbCat-0.14.0-x86_64.dmg" type="application/octet-stream" sparkle:edSignature="bsCvk9u/duZhhZ5LLI2tszKTfEubhdkWO5ZEL52FiuX+zkI9lQ+zCmHGzfqNmH1IXkTAA/oBg9SMxM+erNsSAw==" length="45876313"/>
+      <enclosure url="https://github.com/dbcat-app/dbcat/releases/download/v0.14.0/DbCat-0.14.0-x86_64.dmg" type="application/octet-stream" sparkle:edSignature="bsCvk9u/duZhhZ5LLI2tszKTfEubhdkWO5ZEL52FiuX+zkI9lQ+zCmHGzfqNmH1IXkTAA/oBg9SMxM+erNsSAw==" length="45876313"/>
     </item>
     <item>
       <title>DbCat 0.13.0 (Intel)</title>
