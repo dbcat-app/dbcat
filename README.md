@@ -2,7 +2,7 @@
 
 # DbCat
 
-**A fast, native database client for macOS and Windows, built with Rust.**
+**A free, native database client for macOS and Windows. One app for 14 databases, built with Rust.**
 
 [![Version](https://img.shields.io/github/v/release/dbcat-app/dbcat?color=blue&label=version)](https://github.com/dbcat-app/dbcat/releases)
 [![Platform](https://img.shields.io/badge/platform-macOS%2012%2B%20%7C%20Windows%2010%2F11%20x64-lightgrey)](https://github.com/dbcat-app/dbcat/releases)
@@ -10,11 +10,11 @@
 [![Notarized](https://img.shields.io/badge/Apple-Notarized-green)](https://github.com/dbcat-app/dbcat/releases)
 [![Built with Rust](https://img.shields.io/badge/built%20with-Rust-orange)](https://www.rust-lang.org/)
 
-[Website](https://dbcat.forzens.com) · [Download](#-download) · [Issues](https://github.com/dbcat-app/dbcat/issues) · [Releases](https://github.com/dbcat-app/dbcat/releases)
+[Website](https://dbcat.app) · [Download](#-download) · [Issues](https://github.com/dbcat-app/dbcat/issues) · [Releases](https://github.com/dbcat-app/dbcat/releases)
 
 **English** | [简体中文](README.zh-CN.md)
 
-<img src="docs/screenshots/grid.webp" alt="Browsing a table with the row details panel open" width="100%">
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/browse.webp"><img src="docs/screenshots/browse-light.webp" alt="Browsing a filtered customers table with the row details panel open" width="100%"></picture>
 
 </div>
 
@@ -24,10 +24,11 @@
 
 Many database tools run on Electron, a WebView or the Java runtime, which makes them slow to start and heavy on memory. DbCat is written in native Rust and draws its UI directly on the GPU:
 
-- 🦀 **Native, no browser inside**: no Electron, no WebView. It opens instantly.
-- 🚀 **Smooth on large tables**: rows load page by page (300 per page), so the first page of a million-row MySQL table opens in about 1.3 ms. Every database call runs on a background thread, and the UI stays responsive during slow queries.
+- 🦀 **Native, no browser inside**: no Electron, no WebView. It starts quickly and stays light.
+- 🚀 **Smooth on large tables**: rows load page by page (300 per page), so a million-row table opens as easily as a small one ([measurements](https://dbcat.app/performance/)). Every database call runs on a background thread, and the UI stays responsive during slow queries.
 - 🛡️ **Passwords stay in the system keychain**: database and SSH passwords and key passphrases are stored only in the macOS Keychain or Windows Credential Manager. They are never written to config files or logs, and DbCat has no telemetry or tracking.
 - 🚦 **Guardrails for production**: read-only connections and confirm-before-write. Edits are staged first, and you review the SQL before committing them in one go.
+- 🎁 **Free for personal and commercial use**: no license key. If paid features are added later, what is free today stays free.
 
 ---
 
@@ -47,6 +48,10 @@ Many database tools run on Electron, a WebView or the Java runtime, which makes 
 | Key-value | **Redis** | Key browser, six data types, console, Pub/Sub, ACL; standalone / Sentinel / Cluster |
 | Key-value | **Valkey** | Same capabilities as Redis: key browser, console, Pub/Sub, ACL, Sentinel and Cluster |
 | Document | **MongoDB** | Edit in place in Table / JSON / Tree views, mongosh-syntax queries, indexes and validation rules |
+| Wide-column | **Cassandra** | CQL editor with tracing, backup & restore, roles |
+| Wide-column | **ScyllaDB** | CQL-compatible, with the same features as Cassandra |
+
+DbCat also opens CSV, TSV, JSON and Parquet files as tables you can query with SQL.
 
 > More databases are on the way.
 
@@ -59,10 +64,13 @@ Many database tools run on Electron, a WebView or the Java runtime, which makes 
 - **📐 Visual structure editor**: edit columns, indexes, foreign keys and triggers. DbCat generates the DDL for you to confirm before applying it.
 - **🕸️ ER diagrams**: automatic layout of every table and foreign key in a database. Search to jump to a table, focus on related tables, and double-click to open one.
 - **📦 Import, export and backup**: export to CSV / JSON / SQL and import from CSV. Full and multi-schema backup & restore for MySQL, MariaDB, TiDB, PostgreSQL, CockroachDB, SQL Server, SQLite and ClickHouse, plus backup & restore for MongoDB, Redis and Valkey.
+- **📈 Charts**: turn a query result into a chart without leaving the editor.
+- **🔁 Import your connections**: from TablePlus (macOS), DBeaver, or a Navicat export file, including SSH and TLS settings.
+- **💬 AI assistant**: ask questions, get SQL and fix failed queries. Use Ollama or LM Studio on your computer, or your own Anthropic, OpenAI or compatible API key. By default, changes wait for your approval.
 - **🤖 AI integration (MCP)**: a built-in MCP server you can add to Claude Code, Codex, Cursor, Claude Desktop and other AI tools with one click in Settings. AI tools launch DbCat in the background when they need it. It is off by default, and each connection is authorized separately (off / read-only / changes need approval / changes without approval). Changes proposed by AI show up in DbCat with the statement, the estimated number of affected rows and the reason, and run only after you approve them. Passwords never pass through the AI tool.
 - **🔒 Secure connections**: SSH tunnels (password / private key / ssh-agent), SSL/TLS certificate verification, and color tags for production environments.
 - **⌨️ Keyboard first**: `⌘P` (`Ctrl+P` on Windows) to open a table, `⌘K` (`Ctrl+K`) to switch databases, multiple tabs and split panes, and shortcuts for common actions.
-- **🌐 English and Chinese UI**: follows your system language by default; switch it any time in Preferences.
+- **🌐 Eight interface languages**: English, Simplified and Traditional Chinese, Japanese, Korean, German, French and Russian. DbCat follows your system language by default; switch it any time in Preferences.
 
 ---
 
@@ -70,12 +78,12 @@ Many database tools run on Electron, a WebView or the Java runtime, which makes 
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/sql.webp" alt="SQL query editor with results"><br><sub><b>Query editor</b> with results and selection statistics</sub></td>
-    <td width="50%"><img src="docs/screenshots/er.webp" alt="ER diagram"><br><sub><b>ER diagram</b> with automatic layout</sub></td>
+    <td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/ai.webp"><img src="docs/screenshots/ai-light.webp" alt="AI chat comparing revenue growth by region next to a query chart" width="100%"></picture><br><sub><b>AI assistant</b> answering from your data</sub></td>
+    <td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/plan.webp"><img src="docs/screenshots/plan-light.webp" alt="Query with its execution plan" width="100%"></picture><br><sub><b>Query plan</b> with the time and rows of each step</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/redis-zset.webp" alt="Redis sorted set browser"><br><sub><b>Redis</b> key browser and value editor</sub></td>
-    <td width="50%"><img src="docs/screenshots/mongo-tree.webp" alt="MongoDB documents in tree view"><br><sub><b>MongoDB</b> documents in tree view</sub></td>
+    <td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/er.webp"><img src="docs/screenshots/er-light.webp" alt="ER diagram of the tables and foreign keys" width="100%"></picture><br><sub><b>ER diagram</b> with automatic layout</sub></td>
+    <td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/chart.webp"><img src="docs/screenshots/chart-light.webp" alt="Query result shown as a chart" width="100%"></picture><br><sub><b>Charts</b> from query results</sub></td>
   </tr>
 </table>
 
@@ -85,9 +93,9 @@ Many database tools run on Electron, a WebView or the Java runtime, which makes 
 
 Supports macOS 12+ and Windows 10/11 (x64). macOS builds are notarized by Apple, and both platforms update themselves automatically.
 
-- 🍏 **[macOS · Apple Silicon](https://dbcat.forzens.com/download?arch=arm64&lang=en)**
-- 💻 **[macOS · Intel](https://dbcat.forzens.com/download?arch=x86_64&lang=en)**
-- 🪟 **[Windows (x64)](https://dbcat.forzens.com/download?os=windows&lang=en)**
+- 🍏 **[macOS · Apple Silicon](https://dbcat.app/download?arch=arm64&lang=en)**
+- 💻 **[macOS · Intel](https://dbcat.app/download?arch=x86_64&lang=en)**
+- 🪟 **[Windows (x64)](https://dbcat.app/download?os=windows&lang=en)**
 - Previous versions and release notes: [Releases](https://github.com/dbcat-app/dbcat/releases)
 
 Or install from the command line:
@@ -97,12 +105,12 @@ Or install from the command line:
 brew install --cask dbcat-app/tap/dbcat
 
 # macOS without Homebrew
-curl -fsSL https://dbcat.forzens.com/install.sh | sh
+curl -fsSL https://dbcat.app/install.sh | sh
 ```
 
 ```powershell
 # Windows (PowerShell)
-irm https://dbcat.forzens.com/install.ps1 | iex
+irm https://dbcat.app/install.ps1 | iex
 ```
 
 > **Platform notes**
