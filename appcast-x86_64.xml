@@ -4,6 +4,37 @@
     <title>DbCat</title>
     <!-- ITEMS -->
     <item>
+      <title>DbCat 0.15.1 (Intel)</title>
+      <pubDate>Wed, 23 Dec 2026 11:41:30 +0000</pubDate>
+      <sparkle:version>3398</sparkle:version>
+      <sparkle:shortVersionString>0.15.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/dbcat-app/dbcat/releases/tag/v0.15.1</link>
+      <description><![CDATA[<style>
+body { margin: 0; padding: 10px 14px; font: 13px/1.4 -apple-system, "Segoe UI", sans-serif; color: #1d1d1f; }
+ul { margin: 0; padding: 0; list-style: none; }
+li { margin: 0 0 4px; color: #55555a; }
+li strong { color: #1d1d1f; font-weight: 600; }
+p { margin: 8px 0 0; }
+p.ask { margin-top: 10px; padding-top: 8px; border-top: 1px solid #e3e3e6; font-size: 11px; color: #6e6e73; }
+a { color: #0066cc; text-decoration: none; }
+a:hover { text-decoration: underline; }
+@media (prefers-color-scheme: dark) {
+  body, li strong { color: #f5f5f7; }
+  li { color: #b4b4b9; }
+  p.ask { color: #98989d; border-top-color: #48484a; }
+  a { color: #4da3ff; }
+}
+</style>
+<ul>
+  <li><strong>Large Results Show Sooner</strong>: Less waiting on 10,000 rows.</li>
+  <li><strong>Faster PostgreSQL Sidebar</strong>: For schemas with many tables.</li>
+</ul>
+<p><a href="https://dbcat.app/changelog/#v0.15.1">Full release notes</a></p>
+<p class="ask">Switched back to another tool recently? <a href="https://dbcat.app/feedback#from=update">Tell us why</a>. We read every reply.</p>]]></description>
+      <enclosure url="https://dbcat-dl.forzens.com/DbCat-0.15.1-x86_64.dmg" type="application/octet-stream" sparkle:edSignature="F5TGZBNTHMjSschVtZdu7DjfynEOWzvI8R7YFrHdjA8ZfN+YJ1+8DwRbsZWaxLEwHf+qD2Owuewn/ZAOGVIgAw==" length="49939034"/>
+    </item>
+    <item>
       <title>DbCat 0.15.0 (Intel)</title>
       <pubDate>Tue, 22 Dec 2026 11:38:56 +0000</pubDate>
       <sparkle:version>3372</sparkle:version>
@@ -35,7 +66,7 @@ a:hover { text-decoration: underline; }
 </ul>
 <p><a href="https://dbcat.forzens.com/changelog/#v0.15.0">Full release notes</a></p>
 <p class="ask">Switched back to another tool recently? <a href="https://dbcat.forzens.com/feedback#from=update">Tell us why</a>. We read every reply.</p>]]></description>
-      <enclosure url="https://dbcat-dl.forzens.com/DbCat-0.15.0-x86_64.dmg" type="application/octet-stream" sparkle:edSignature="kg8oTOlJ6RinY7neB+zIRLJFZHOzeHiVoWhnQ+sRcwwLy3Q/rNsDsr4Qe8X7aTbcmW2ZP7A2dWPDY6LpA0GdCw==" length="49794650"/>
+      <enclosure url="https://github.com/dbcat-app/dbcat/releases/download/v0.15.0/DbCat-0.15.0-x86_64.dmg" type="application/octet-stream" sparkle:edSignature="kg8oTOlJ6RinY7neB+zIRLJFZHOzeHiVoWhnQ+sRcwwLy3Q/rNsDsr4Qe8X7aTbcmW2ZP7A2dWPDY6LpA0GdCw==" length="49794650"/>
     </item>
     <item>
       <title>DbCat 0.14.1 (Intel)</title>
