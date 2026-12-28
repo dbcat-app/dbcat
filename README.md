@@ -2,10 +2,10 @@
 
 # DbCat
 
-**A free, native database client for macOS and Windows. One app for 14 databases, built with Rust.**
+**A free, native database client for macOS, Windows and Linux. One app for 14 databases, built with Rust.**
 
 [![Version](https://img.shields.io/github/v/release/dbcat-app/dbcat?color=blue&label=version)](https://github.com/dbcat-app/dbcat/releases)
-[![Platform](https://img.shields.io/badge/platform-macOS%2012%2B%20%7C%20Windows%2010%2F11%20x64-lightgrey)](https://github.com/dbcat-app/dbcat/releases)
+[![Platform](https://img.shields.io/badge/platform-macOS%2012%2B%20%7C%20Windows%2010%2F11%20x64%20%7C%20Linux%20x64-lightgrey)](https://github.com/dbcat-app/dbcat/releases)
 [![Arch](https://img.shields.io/badge/arch-Apple%20Silicon%20%7C%20Intel%20%7C%20x64-success)](https://github.com/dbcat-app/dbcat/releases)
 [![Notarized](https://img.shields.io/badge/Apple-Notarized-green)](https://github.com/dbcat-app/dbcat/releases)
 [![Built with Rust](https://img.shields.io/badge/built%20with-Rust-orange)](https://www.rust-lang.org/)
@@ -26,7 +26,7 @@ Many database tools run on Electron, a WebView or the Java runtime, which makes 
 
 - 🦀 **Native, no browser inside**: no Electron, no WebView. It starts quickly and stays light.
 - 🚀 **Smooth on large tables**: rows load page by page (300 per page), so a million-row table opens as easily as a small one ([measurements](https://dbcat.app/performance/)). Every database call runs on a background thread, and the UI stays responsive during slow queries.
-- 🛡️ **Passwords stay in the system keychain**: database and SSH passwords and key passphrases are stored only in the macOS Keychain or Windows Credential Manager. They are never written to config files or logs, and DbCat has no telemetry or tracking.
+- 🛡️ **Passwords stay in the system keychain**: database and SSH passwords and key passphrases are stored only in the macOS Keychain, Windows Credential Manager or the Linux system keyring. They are never written to config files or logs, and DbCat has no telemetry or tracking.
 - 🚦 **Guardrails for production**: read-only connections and confirm-before-write. Edits are staged first, and you review the SQL before committing them in one go.
 - 🎁 **Free for personal and commercial use**: no license key. If paid features are added later, what is free today stays free.
 
@@ -69,7 +69,7 @@ DbCat also opens CSV, TSV, JSON and Parquet files as tables you can query with S
 - **💬 AI assistant**: ask questions, get SQL and fix failed queries. Use Ollama or LM Studio on your computer, or your own Anthropic, OpenAI or compatible API key. By default, changes wait for your approval.
 - **🤖 AI integration (MCP)**: a built-in MCP server you can add to Claude Code, Codex, Cursor, Claude Desktop and other AI tools with one click in Settings. AI tools launch DbCat in the background when they need it. It is off by default, and each connection is authorized separately (off / read-only / changes need approval / changes without approval). Changes proposed by AI show up in DbCat with the statement, the estimated number of affected rows and the reason, and run only after you approve them. Passwords never pass through the AI tool.
 - **🔒 Secure connections**: SSH tunnels (password / private key / ssh-agent), SSL/TLS certificate verification, and color tags for production environments.
-- **⌨️ Keyboard first**: `⌘P` (`Ctrl+P` on Windows) to open a table, `⌘K` (`Ctrl+K`) to switch databases, multiple tabs and split panes, and shortcuts for common actions.
+- **⌨️ Keyboard first**: `⌘P` (`Ctrl+P` on Windows and Linux) to open a table, `⌘K` (`Ctrl+K`) to switch databases, multiple tabs and split panes, and shortcuts for common actions.
 - **🌐 Eight interface languages**: English, Simplified and Traditional Chinese, Japanese, Korean, German, French and Russian. DbCat follows your system language by default; switch it any time in Preferences.
 
 ---
@@ -91,11 +91,12 @@ DbCat also opens CSV, TSV, JSON and Parquet files as tables you can query with S
 
 ## 📥 Download
 
-Supports macOS 12+ and Windows 10/11 (x64). macOS builds are notarized by Apple, and both platforms update themselves automatically.
+Supports macOS 12+, Windows 10/11 (x64) and Linux (x64: Ubuntu 22.04+, Debian 12+, Fedora, RHEL / Rocky / Alma 9+). macOS builds are notarized by Apple. DbCat updates itself on macOS and Windows, and through your package manager on Linux.
 
 - 🍏 **[macOS · Apple Silicon](https://dbcat.app/download?arch=arm64&lang=en)**
 - 💻 **[macOS · Intel](https://dbcat.app/download?arch=x86_64&lang=en)**
 - 🪟 **[Windows (x64)](https://dbcat.app/download?os=windows&lang=en)**
+- 🐧 **Linux (x64)**: [.deb](https://dbcat.app/download?os=linux&format=deb&lang=en) for Debian and Ubuntu, [.rpm](https://dbcat.app/download?os=linux&format=rpm&lang=en) for Fedora and RHEL
 - Previous versions and release notes: [Releases](https://github.com/dbcat-app/dbcat/releases)
 
 Or install from the command line:
@@ -105,6 +106,9 @@ Or install from the command line:
 brew install --cask dbcat-app/tap/dbcat
 
 # macOS without Homebrew
+curl -fsSL https://dbcat.app/install.sh | sh
+
+# Linux: adds the update source and installs DbCat (needs sudo)
 curl -fsSL https://dbcat.app/install.sh | sh
 ```
 
@@ -116,6 +120,7 @@ irm https://dbcat.app/install.ps1 | iex
 > **Platform notes**
 > - **macOS**: built-in auto-update notifies you of new versions, upgrades in one click and picks the right build for your Mac's chip.
 > - **Windows**: the installer is an unsigned beta. If SmartScreen appears, click "More info" → "Run anyway". It also updates itself (users on 0.7.0 or 0.7.1 need to install a newer version from the website once).
+> - **Linux**: installing adds the DbCat update source, so new versions arrive with your system updates. ARM64, Arch and openSUSE are not supported yet.
 
 ---
 

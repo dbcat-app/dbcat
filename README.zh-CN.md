@@ -2,10 +2,10 @@
 
 # DbCat
 
-**免费、原生的 macOS 与 Windows 数据库客户端，一个应用连接 14 种数据库，用 Rust 编写**
+**免费、原生的 macOS、Windows 与 Linux 数据库客户端，一个应用连接 14 种数据库，用 Rust 编写**
 
 [![Version](https://img.shields.io/github/v/release/dbcat-app/dbcat?color=blue&label=version)](https://github.com/dbcat-app/dbcat/releases)
-[![Platform](https://img.shields.io/badge/platform-macOS%2012%2B%20%7C%20Windows%2010%2F11%20x64-lightgrey)](https://github.com/dbcat-app/dbcat/releases)
+[![Platform](https://img.shields.io/badge/platform-macOS%2012%2B%20%7C%20Windows%2010%2F11%20x64%20%7C%20Linux%20x64-lightgrey)](https://github.com/dbcat-app/dbcat/releases)
 [![Arch](https://img.shields.io/badge/arch-Apple%20Silicon%20%7C%20Intel%20%7C%20x64-success)](https://github.com/dbcat-app/dbcat/releases)
 [![Notarized](https://img.shields.io/badge/Apple-Notarized-green)](https://github.com/dbcat-app/dbcat/releases)
 [![Built with Rust](https://img.shields.io/badge/built%20with-Rust-orange)](https://www.rust-lang.org/)
@@ -26,7 +26,7 @@
 
 - 🦀 **原生，不套浏览器**：没有 Electron 与 WebView，启动快、占用少。
 - 🚀 **大表也不卡**：分页按需取数（每页 300 行），百万行的表打开起来和小表一样轻松（[实测数据](https://dbcat.app/zh/performance/)）；所有数据库调用都在后台线程执行，慢查询期间界面照常响应。
-- 🛡️ **密码只进系统钥匙串**：数据库、SSH 的密码与私钥口令只保存在 macOS 钥匙串或 Windows 凭据管理器中；不写入配置文件，不出现在日志里，不内置任何统计或追踪。
+- 🛡️ **密码只进系统钥匙串**：数据库、SSH 的密码与私钥口令只保存在 macOS 钥匙串、Windows 凭据管理器或 Linux 系统密钥环中；不写入配置文件，不出现在日志里，不内置任何统计或追踪。
 - 🚦 **生产库护栏**：只读连接、写前确认，数据修改先暂存、预览 SQL 后一次提交。
 - 🎁 **个人与商用都免费**：不需要许可证。以后即使增加付费功能，现在免费的功能也会一直免费。
 
@@ -69,7 +69,7 @@
 - **💬 AI 助手**：提问、写 SQL、修复出错的查询。可用本机的 Ollama 或 LM Studio，也可用你自己的 Anthropic、OpenAI 或兼容接口的密钥；默认情况下，修改要经你批准才执行。
 - **🤖 AI 接入（MCP）**：内置 MCP 服务器，在设置里一键添加到 Claude Code、Codex、Cursor、Claude Desktop 等 AI 工具，AI 工具需要时会在后台自动启动 DbCat。默认关闭，每个连接单独授权（关闭 / 只读 / 修改需审批 / 修改免审批）；AI 提出的修改在 DbCat 里展示语句、预计影响行数与理由，由你批准后执行，密码不经过 AI 工具。
 - **🔒 安全连接**：SSH 隧道（密码 / 私钥 / ssh-agent）、SSL/TLS 证书校验，生产环境可用颜色标记。
-- **⌨️ 键盘优先**：`⌘P`（Windows 上为 `Ctrl+P`）快速打开表、`⌘K`（`Ctrl+K`）切换数据库，多标签与分屏，常用操作都有快捷键。
+- **⌨️ 键盘优先**：`⌘P`（Windows 与 Linux 上为 `Ctrl+P`）快速打开表、`⌘K`（`Ctrl+K`）切换数据库，多标签与分屏，常用操作都有快捷键。
 - **🌐 8 种界面语言**：简体中文、繁体中文、英文、日文、韩文、德文、法文与俄文；默认跟随系统语言，可在偏好设置中切换。
 
 ---
@@ -91,11 +91,12 @@
 
 ## 📥 下载
 
-支持 macOS 12+ 与 Windows 10/11 (x64)。macOS 安装包已通过 Apple 公证，两个平台都内置自动更新。
+支持 macOS 12+、Windows 10/11 (x64) 与 Linux（x64：Ubuntu 22.04+、Debian 12+、Fedora、RHEL / Rocky / Alma 9+）。macOS 安装包已通过 Apple 公证。macOS 与 Windows 版内置自动更新，Linux 版随系统更新。
 
 - 🍏 **[macOS · Apple 芯片版](https://dbcat.app/download?arch=arm64&lang=zh)**
 - 💻 **[macOS · Intel 版](https://dbcat.app/download?arch=x86_64&lang=zh)**
 - 🪟 **[Windows 版 (x64)](https://dbcat.app/download?os=windows&lang=zh)**
+- 🐧 **Linux 版 (x64)**：Debian 与 Ubuntu 用 [.deb](https://dbcat.app/download?os=linux&format=deb&lang=zh)，Fedora 与 RHEL 用 [.rpm](https://dbcat.app/download?os=linux&format=rpm&lang=zh)
 - 历史版本与更新说明：[Releases](https://github.com/dbcat-app/dbcat/releases)
 
 或用命令行安装：
@@ -105,6 +106,9 @@
 brew install --cask dbcat-app/tap/dbcat
 
 # macOS（不用 Homebrew）
+curl -fsSL https://dbcat.app/install.sh | sh
+
+# Linux：添加更新源并安装 DbCat（需要 sudo）
 curl -fsSL https://dbcat.app/install.sh | sh
 ```
 
@@ -116,6 +120,7 @@ irm https://dbcat.app/install.ps1 | iex
 > **平台说明**
 > - **macOS**：内置自动更新，有新版本时提示一键升级，并自动匹配你的 Mac 芯片。
 > - **Windows**：未签名 Beta 安装包；若弹出 SmartScreen 提示，点「更多信息」→「仍要运行」；内置自动更新（0.7.0 / 0.7.1 用户需从官网手动安装一次新版）。
+> - **Linux**：安装时会添加 DbCat 的更新源，以后随系统更新。暂不支持 ARM64、Arch 和 openSUSE。
 
 ---
 
