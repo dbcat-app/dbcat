@@ -4,6 +4,75 @@
     <title>DbCat</title>
     <!-- ITEMS -->
     <item>
+      <title>DbCat 0.17.0 (Apple Silicon)</title>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <pubDate>Thu, 31 Dec 2026 16:14:40 +0000</pubDate>
+      <sparkle:version>4121</sparkle:version>
+      <sparkle:shortVersionString>0.17.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/dbcat-app/dbcat/releases/tag/v0.17.0</link>
+      <description><![CDATA[<style>
+body { margin: 0; padding: 10px 14px; font: 13px/1.4 -apple-system, "Segoe UI", sans-serif; color: #1d1d1f; }
+ul { margin: 0; padding: 0; list-style: none; }
+li { margin: 0 0 4px; color: #55555a; }
+li strong { color: #1d1d1f; font-weight: 600; }
+p { margin: 8px 0 0; }
+p.ask { margin-top: 10px; padding-top: 8px; border-top: 1px solid #e3e3e6; font-size: 11px; color: #6e6e73; }
+a { color: #0066cc; text-decoration: none; }
+a:hover { text-decoration: underline; }
+@media (prefers-color-scheme: dark) {
+  body, li strong { color: #f5f5f7; }
+  li { color: #b4b4b9; }
+  p.ask { color: #98989d; border-top-color: #48484a; }
+  a { color: #4da3ff; }
+}
+</style>
+<ul>
+  <li><strong>Open and Save .sql Files</strong>: Edit scripts right in a tab.</li>
+  <li><strong>Explain with AI</strong>: See which plan steps are slow and why.</li>
+  <li><strong>Better CSV</strong>: MySQL and PostgreSQL exports import correctly.</li>
+  <li><strong>DuckDB Schemas</strong>: Switch, create and drop them.</li>
+  <li><strong>Cassandra and ScyllaDB</strong>: Exact row counts, faster restore.</li>
+</ul>
+<p><a href="https://dbcat.app/changelog/#v0.17.0">Full release notes</a></p>
+<p class="ask">Switched back to another tool recently? <a href="https://dbcat.app/feedback#from=update">Tell us why</a>. We read every reply.</p>]]></description>
+      <enclosure url="https://dbcat-dl.forzens.com/DbCat-0.17.0-arm64.dmg" type="application/octet-stream" sparkle:edSignature="ihyE2aKaNDOvfAMJMple5tEMv4J5ubdfL2dq0CyJyZnrVskfgfEB2SkqnIjUDvwISQxmW8SzXdoF9Sp+erFBDQ==" length="43621465"/>
+    </item>
+    <item>
+      <title>DbCat 0.17.0 (Intel)</title>
+      <pubDate>Thu, 31 Dec 2026 16:14:44 +0000</pubDate>
+      <sparkle:version>4121</sparkle:version>
+      <sparkle:shortVersionString>0.17.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/dbcat-app/dbcat/releases/tag/v0.17.0</link>
+      <description><![CDATA[<style>
+body { margin: 0; padding: 10px 14px; font: 13px/1.4 -apple-system, "Segoe UI", sans-serif; color: #1d1d1f; }
+ul { margin: 0; padding: 0; list-style: none; }
+li { margin: 0 0 4px; color: #55555a; }
+li strong { color: #1d1d1f; font-weight: 600; }
+p { margin: 8px 0 0; }
+p.ask { margin-top: 10px; padding-top: 8px; border-top: 1px solid #e3e3e6; font-size: 11px; color: #6e6e73; }
+a { color: #0066cc; text-decoration: none; }
+a:hover { text-decoration: underline; }
+@media (prefers-color-scheme: dark) {
+  body, li strong { color: #f5f5f7; }
+  li { color: #b4b4b9; }
+  p.ask { color: #98989d; border-top-color: #48484a; }
+  a { color: #4da3ff; }
+}
+</style>
+<ul>
+  <li><strong>Open and Save .sql Files</strong>: Edit scripts right in a tab.</li>
+  <li><strong>Explain with AI</strong>: See which plan steps are slow and why.</li>
+  <li><strong>Better CSV</strong>: MySQL and PostgreSQL exports import correctly.</li>
+  <li><strong>DuckDB Schemas</strong>: Switch, create and drop them.</li>
+  <li><strong>Cassandra and ScyllaDB</strong>: Exact row counts, faster restore.</li>
+</ul>
+<p><a href="https://dbcat.app/changelog/#v0.17.0">Full release notes</a></p>
+<p class="ask">Switched back to another tool recently? <a href="https://dbcat.app/feedback#from=update">Tell us why</a>. We read every reply.</p>]]></description>
+      <enclosure url="https://dbcat-dl.forzens.com/DbCat-0.17.0-x86_64.dmg" type="application/octet-stream" sparkle:edSignature="L500+UiKtc2hWtsr6h39wbdHoqjvVRlxszHCYo02gzSBH7arPLou3Yy1sFfRKszrvty0W9/0Xqh/tJ/UUxM3Cg==" length="51695706"/>
+    </item>
+    <item>
       <title>DbCat 0.16.0 (Apple Silicon)</title>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
       <pubDate>Mon, 28 Dec 2026 08:14:34 +0000</pubDate>
@@ -36,7 +105,7 @@ a:hover { text-decoration: underline; }
 </ul>
 <p><a href="https://dbcat.app/changelog/#v0.16.0">Full release notes</a></p>
 <p class="ask">Switched back to another tool recently? <a href="https://dbcat.app/feedback#from=update">Tell us why</a>. We read every reply.</p>]]></description>
-      <enclosure url="https://dbcat-dl.forzens.com/DbCat-0.16.0-arm64.dmg" type="application/octet-stream" sparkle:edSignature="1nzBTHYhGqpK/wXm3k67FcJnWqBSwDS5KPR62C7EeKAEDoyCNHSSQRA3kZZcgOvEOE/a0dSCj+iNBfZ1hy1xDw==" length="42561112"/>
+      <enclosure url="https://github.com/dbcat-app/dbcat/releases/download/v0.16.0/DbCat-0.16.0-arm64.dmg" type="application/octet-stream" sparkle:edSignature="1nzBTHYhGqpK/wXm3k67FcJnWqBSwDS5KPR62C7EeKAEDoyCNHSSQRA3kZZcgOvEOE/a0dSCj+iNBfZ1hy1xDw==" length="42561112"/>
     </item>
     <item>
       <title>DbCat 0.16.0 (Intel)</title>
@@ -70,7 +139,7 @@ a:hover { text-decoration: underline; }
 </ul>
 <p><a href="https://dbcat.app/changelog/#v0.16.0">Full release notes</a></p>
 <p class="ask">Switched back to another tool recently? <a href="https://dbcat.app/feedback#from=update">Tell us why</a>. We read every reply.</p>]]></description>
-      <enclosure url="https://dbcat-dl.forzens.com/DbCat-0.16.0-x86_64.dmg" type="application/octet-stream" sparkle:edSignature="Sr4ur/U/M0wy5CYxzZWH/2SMT78qFPizMxoAx602n7KXciK975+Ii/qXH1sLn2Y3hfHheCKiuOkVY0hmB88NBA==" length="50489945"/>
+      <enclosure url="https://github.com/dbcat-app/dbcat/releases/download/v0.16.0/DbCat-0.16.0-x86_64.dmg" type="application/octet-stream" sparkle:edSignature="Sr4ur/U/M0wy5CYxzZWH/2SMT78qFPizMxoAx602n7KXciK975+Ii/qXH1sLn2Y3hfHheCKiuOkVY0hmB88NBA==" length="50489945"/>
     </item>
     <item>
       <title>DbCat 0.15.1 (Apple Silicon)</title>
